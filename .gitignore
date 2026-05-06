@@ -1,0 +1,4 @@
+node_modules/
+temp_*.mp4
+bot_log.txt
+.wwebjs_auth/
